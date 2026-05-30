@@ -19,12 +19,11 @@ CSE @ IIT Patna | Competitive Programmer | Building toward Google & ML
 - Game Development
 - Quantitative Trading
 - AI/ML
+<!-- remember to add hte stats stuff
+![Harshil's GitHub Stats](https://github-readme-stats.shion.dev/api?username=harshilchukkala&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true)
 
-## 📊 Stats
-![Harshil's GitHub Stats](https://github-readme-stats.vercel.app/api?username=harshilchukkala&show_icons=true&theme=tokyonight&cache_seconds=1800)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=harshilchukkala&layout=compact&theme=tokyonight&cache_seconds=1800)
-
+![Top Languages](https://github-readme-stats.shion.dev/api/top-langs/?username=harshilchukkala&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+-->
 ## 🔗 Links
 - Codeforces: [harshilchukkala](https://codeforces.com/profile/harshilchukkala)
 - LinkedIn: coming soon
