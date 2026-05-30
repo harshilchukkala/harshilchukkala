@@ -21,9 +21,9 @@ CSE @ IIT Patna | Competitive Programmer | Building toward Google & ML
 - AI/ML
 
 ## 📊 Stats
-![Harshil's GitHub Stats](https://github-readme-stats.vercel.app/api?username=harshilchukkala&show_icons=true&theme=tokyonight)
+![Harshil's GitHub Stats](https://github-readme-stats.vercel.app/api?username=harshilchukkala&show_icons=true&theme=tokyonight&cache_seconds=1800)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=harshilchukkala&layout=compact&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=harshilchukkala&layout=compact&theme=tokyonight&cache_seconds=1800)
 
 ## 🔗 Links
 - Codeforces: [harshilchukkala](https://codeforces.com/profile/harshilchukkala)
