@@ -6,7 +6,7 @@ CSE @ IIT Patna | Competitive Programmer | Building toward Google & ML
 
 ## 🔨 Currently Working On
 - CP-31 sheet on Codeforces
-- C++ — DSA & game dev with Raylib
+- C++ — DSA & game dev
 - Learning Python + ML basics
 
 ## 🌱 Learning
