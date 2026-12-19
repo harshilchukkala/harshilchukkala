@@ -1,30 +1,19 @@
 # Harshil Chukkala
 
-B.Tech Computer Science and Engineering at IIT Patna (2025 to 2029). I learn how things work by building them from scratch: version control, assemblers, emulators, physics simulations.
+Computer Science and Engineering undergraduate at IIT Patna. Interested in systems, low-level programming and machine learning.
 
 ## Projects
 
-| Project | What it is | Built with |
+| Project | Description | Stack |
 |---|---|---|
-| [gito](https://github.com/harshilchukkala/gito) | git's object storage reimplemented: blobs, trees and commits in git's exact format, readable by real git | Python |
-| [IITPSx Assembler and Emulator](https://github.com/harshilchukkala/IITPSx-Assembler-Emulator) | two-pass assembler and fetch-decode-execute emulator for a 21-instruction stack ISA | C99, Make |
-| [Atom](https://github.com/harshilchukkala/Atom) | 3D hydrogen orbitals by rejection sampling, plus a 2D Bohr-model sandbox | C++, raylib |
-| [CP-31 Solutions](https://github.com/harshilchukkala/CP-31-solutions) | competitive programming solutions organised by rating | C, C++ |
+| [gito](https://github.com/harshilchukkala/gito) | Reimplementation of git's object storage, compatible with real git | Python |
+| [IITPSx Assembler and Emulator](https://github.com/harshilchukkala/IITPSx-Assembler-Emulator) | Two-pass assembler and emulator for a stack-based ISA | C99 |
+| [Atom](https://github.com/harshilchukkala/Atom) | 3D atomic orbital renderer and 2D Bohr-model sandbox | C++, raylib |
 
-## Now
+## Skills
 
-- Finishing gito: log, branches, checkout and a simple remote
-- Next: a limit order book and matching engine in C++, with latency benchmarks
-- Daily: Codeforces, probability, mental maths
+C, C++, Python, Linux, Git, Make
 
-## Competitive programming
+## Contact
 
-Codeforces: [harshilchukkala](https://codeforces.com/profile/harshilchukkala), Pupil (max 1225)
-
-## Tools
-
-C, C++, Python, Linux, Git, Make, GCC
-
-## Links
-
-[LinkedIn](https://www.linkedin.com/in/harshil-chukkala-259b173a1/) | [Codeforces](https://codeforces.com/profile/harshilchukkala)
+[LinkedIn](https://www.linkedin.com/in/harshil-chukkala-259b173a1/) · [Codeforces](https://codeforces.com/profile/harshilchukkala)
