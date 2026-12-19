@@ -1,44 +1,30 @@
-# Hi, I'm Harshil 👋
+# Harshil Chukkala
 
-CSE @ IIT Patna | Competitive Programmer | Building toward Google & ML
+B.Tech Computer Science and Engineering at IIT Patna (2025 to 2029). I learn how things work by building them from scratch: version control, assemblers, emulators, physics simulations.
 
----
+## Projects
 
-## 🔨 Currently Working On
-- CP-31 sheet on Codeforces
-- C++ — DSA & game dev
-- Learning Python + ML basics
+| Project | What it is | Built with |
+|---|---|---|
+| [gito](https://github.com/harshilchukkala/gito) | git's object storage reimplemented: blobs, trees and commits in git's exact format, readable by real git | Python |
+| [IITPSx Assembler and Emulator](https://github.com/harshilchukkala/IITPSx-Assembler-Emulator) | two-pass assembler and fetch-decode-execute emulator for a 21-instruction stack ISA | C99, Make |
+| [Atom](https://github.com/harshilchukkala/Atom) | 3D hydrogen orbitals by rejection sampling, plus a 2D Bohr-model sandbox | C++, raylib |
+| [CP-31 Solutions](https://github.com/harshilchukkala/CP-31-solutions) | competitive programming solutions organised by rating | C, C++ |
 
-## 🌱 Learning
-- Data Structures & Algorithms
-- Machine Learning & Math for ML
-- System Design
+## Now
 
-## 🎯 Interests
-- Competitive Programming
-- Game Development
-- Quantitative Trading
-- AI/ML
-<!-- remember to add hte stats stuff
-![Harshil's GitHub Stats](https://github-readme-stats.shion.dev/api?username=harshilchukkala&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true)
+- Finishing gito: log, branches, checkout and a simple remote
+- Next: a limit order book and matching engine in C++, with latency benchmarks
+- Daily: Codeforces, probability, mental maths
 
-![Top Languages](https://github-readme-stats.shion.dev/api/top-langs/?username=harshilchukkala&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
--->
-## 🔗 Links
-- Codeforces: [harshilchukkala](https://codeforces.com/profile/harshilchukkala)
-- LinkedIn: coming soon
+## Competitive programming
 
-<!--
-**harshilchukkala/harshilchukkala** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Codeforces: [harshilchukkala](https://codeforces.com/profile/harshilchukkala), Pupil (max 1225)
 
-Here are some ideas to get you started:
+## Tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+C, C++, Python, Linux, Git, Make, GCC
+
+## Links
+
+[LinkedIn](https://www.linkedin.com/in/harshil-chukkala-259b173a1/) | [Codeforces](https://codeforces.com/profile/harshilchukkala)
